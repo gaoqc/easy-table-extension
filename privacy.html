@@ -17,25 +17,25 @@
         
         <header class="border-b border-slate-100 pb-8 mb-8">
             <h1 class="text-3xl font-bold text-slate-900">Privacy Policy</h1>
-            <p class="text-slate-500 mt-2">Last Updated: October 17, 2026</p>
+            <p class="text-slate-500 mt-2">Last updated: December 2, 2026</p>
         </header>
 
         <section class="space-y-8">
             <div>
                 <h2 class="text-xl font-semibold text-slate-900 mb-3">1. Introduction</h2>
                 <p class="leading-relaxed text-slate-600">
-                    Welcome to <strong>Easy Table: Smart Web Data Extractor</strong>. We value your privacy and are committed to protecting your personal data. This policy explains how our browser extension operates in version 2.0.0.
+                    This policy explains how the <strong>Easy Table</strong> Chrome extension handles table data, browser permissions, and optional Google Sheets exports.
                 </p>
             </div>
 
             <div class="bg-blue-50 p-6 rounded-lg border border-blue-100">
                 <h2 class="text-xl font-semibold text-blue-900 mb-3">2. Local Processing</h2>
-                <p class="leading-relaxed text-blue-800">Table extraction, editing, comparison, combination, and export are performed in your browser. Table data and settings used by the extension are stored locally in your browser. The extension does not require an account.</p>
+                <p class="leading-relaxed text-blue-800">Table extraction, editing, comparison, combination, and local downloads run in your browser. The extension stores saved tables and preferences in browser storage. You can use the extension without an Easy Table account.</p>
             </div>
 
             <div>
                 <h2 class="text-xl font-semibold text-slate-900 mb-3">3. Use of Permissions</h2>
-                <p class="text-slate-600 mb-4 text-sm">Version 2.0 requests the following permissions:</p>
+                <p class="text-slate-600 mb-4 text-sm">The extension uses the following browser permissions for its table tools.</p>
                 <ul class="space-y-4">
                     <li class="flex gap-3"><span class="font-mono bg-slate-100 px-2 py-0.5 rounded text-sm h-fit">activeTab</span><span class="text-slate-600 text-sm">Helps the extension interact with the active page to detect and highlight tables.</span></li>
                     <li class="flex gap-3"><span class="font-mono bg-slate-100 px-2 py-0.5 rounded text-sm h-fit">storage</span><span class="text-slate-600 text-sm">Stores tables and preferences locally in the browser.</span></li>
@@ -47,7 +47,13 @@
 
             <div>
                 <h2 class="text-xl font-semibold text-slate-900 mb-3">4. Exported Data</h2>
-                <p class="leading-relaxed text-slate-600">When you export a file or copy data, the result is saved or placed on your clipboard through your browser. What you do with that data afterward is up to you.</p>
+                <p class="leading-relaxed text-slate-600">When you download a file or copy data, your browser saves the file or places the result on your clipboard.</p>
+                <h3 class="text-lg font-semibold text-slate-900 mt-5 mb-2">Optional Google Sheets export</h3>
+                <p class="leading-relaxed text-slate-600">When you confirm <strong>Save to Google Sheets</strong>, the extension sends the selected spreadsheet title and cell contents directly to Google over HTTPS to create and populate a spreadsheet in the Google account you authorize. The export does not pass through an Easy Table server.</p>
+                <p class="leading-relaxed text-slate-600 mt-3">The extension uses Chrome’s <code>identity</code> permission to obtain Google authorization and accesses <code>sheets.googleapis.com</code> to create and write the file. It requests the file-level <code>drive.file</code> scope for this export. Chrome manages the authorization token. Easy Table uses the spreadsheet ID returned by Google to write the cells and open the resulting file.</p>
+                <p class="leading-relaxed text-slate-600 mt-3">The extension keeps the current export request and its status in temporary browser session storage so a failed write can be retried. The completed spreadsheet remains in your Google account. You can delete it from Google Drive and remove Easy Table’s access from your Google Account settings.</p>
+                <h3 class="text-lg font-semibold text-slate-900 mt-5 mb-2">Limited Use</h3>
+                <p class="leading-relaxed text-slate-600">Easy Table uses information received from Google APIs to complete the Google Sheets export you request, in accordance with the <a href="https://developer.chrome.com/docs/webstore/program-policies/limited-use" class="text-blue-600 hover:underline">Chrome Web Store User Data Policy and its Limited Use requirements</a> and the <a href="https://developers.google.com/terms/api-services-user-data-policy" class="text-blue-600 hover:underline">Google API Services User Data Policy</a>.</p>
             </div>
 
             <div>

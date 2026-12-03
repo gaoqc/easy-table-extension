@@ -1,13 +1,14 @@
 # Easy Table: Smart Web Data Extractor
 
-[Install from the Chrome Web Store](https://chromewebstore.google.com/detail/table-flow-ai/flcedioalfgopopllgbheaejnpibfiam) · [Privacy policy](https://gaoqc.github.io/easy-table-extension/privacy.html) · [Report an issue](https://github.com/gaoqc/easy-table-extension/issues)
+[Install from the Chrome Web Store](https://chromewebstore.google.com/detail/table-flow-ai/flcedioalfgopopllgbheaejnpibfiam) · [Website](https://www.easytables.app/) · [Privacy policy](https://www.easytables.app/privacy.html) · [Report an issue](https://github.com/gaoqc/easy-table-extension/issues)
 
-Easy Table 2.0 helps you extract, edit, compare, combine, and export table data in your browser.
+Easy Table helps you extract, edit, compare, combine, and export table data in Chrome.
 
 ## Basic features
 
 - **Extract and import:** Detect and preview web tables, or import CSV, Excel, and clipboard data.
 - **Export in multiple formats:** Download tables as Excel, CSV, PDF, or PNG, including batch exports.
+- **Save to Google Sheets:** Create a spreadsheet from the table list or floating toolbar. Review the title and table size before saving.
 - **Copy and paste:** Copy tables as plain text, Markdown, or JSON, and import supported clipboard data.
 - **Edit and clean:** Edit cells, remove rows or columns, sort data, and rename columns.
 - **Quick access:** Use the floating toolbar and pin tables to Home.
@@ -21,7 +22,7 @@ Easy Table 2.0 helps you extract, edit, compare, combine, and export table data 
 - **Summarize data:** Group rows and calculate sums, counts, distinct counts, averages, minimums, and maximums; inspect the source records for each group.
 - **SQL and column tools:** Generate batch INSERT statements for MySQL, Oracle, or OceanBase in Oracle-compatible mode, and process column values and names.
 
-Table processing and storage are local to your browser. See the [privacy policy](https://gaoqc.github.io/easy-table-extension/privacy.html) for details.
+Table processing and local downloads run in your browser. If you confirm a Google Sheets export, Easy Table sends the selected title and cell contents directly to Google to create a spreadsheet in the account you authorize. See the [privacy policy](https://www.easytables.app/privacy.html) for details.
 
 ## Getting started
 
@@ -30,4 +31,4 @@ Table processing and storage are local to your browser. See the [privacy policy]
 3. Preview and edit the table, or pin tables to Home to use the multi-table tools.
 4. Copy or export the result.
 
-Try the [demo page](https://gaoqc.github.io/easy-table-extension/tables.html), or [open an issue](https://github.com/gaoqc/easy-table-extension/issues) for support.
+Try the [demo page](https://www.easytables.app/tables.html), or [open an issue](https://github.com/gaoqc/easy-table-extension/issues) for support.
